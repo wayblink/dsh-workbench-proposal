@@ -1,6 +1,8 @@
 # DSH 工作台 / profile 一键切换 · 建议帖配图
 
-本仓库存放 DeepSeek Harness 社区建议帖的三张实拍截图。建议帖见（待补链接）。
+本仓库存放 DeepSeek Harness 社区建议帖的三张实拍截图。
+
+**建议帖：** https://github.com/deepseek-ai/deepseek-harness/discussions/15912
 
 | 文件 | 内容 |
 |---|---|
